@@ -1,0 +1,14 @@
+# Direct dependencies of the agents service (python:3.13-slim, linux/arm64).
+# The full resolved set is frozen in constraints.txt and used by the Dockerfile.
+langchain==1.5.2
+langchain-core==1.8.5
+langgraph==1.2.24
+langgraph-checkpoint-sqlite==3.1.3
+langchain-anthropic==1.7.13
+# langchain-anthropic documents support for anthropic 0.x/1.x only; nothing in the stack tests 2.x.
+anthropic==1.17.0
+httpx==0.28.1
+pydantic==2.14.4
+fastapi==0.165.0
+uvicorn==0.54.0
+pytest==9.2.0

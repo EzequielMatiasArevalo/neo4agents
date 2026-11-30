@@ -1,0 +1,10 @@
+# Runtime
+duckdb==2.0.1
+neo4j==6.4.1
+pytz==2026.6
+# Tests (run inside the container against the live stack), with pytest's own dependencies pinned too
+pytest==9.2.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pygments==2.21.0

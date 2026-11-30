@@ -1,0 +1,11 @@
+# Runtime
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+neo4j==6.4.1
+fastembed==0.9.1
+onnxruntime==1.32.0
+jsonschema==4.26.0
+# Tests (run inside the container against the live stack)
+pytest==9.2.0
+httpx==0.28.1
